@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="205" viewBox="0 0 960 205" role="img" aria-labelledby="title desc">
+  <title id="title">Daniel Trindade</title>
+  <desc id="desc">Software engineer · Backend, full stack and applied AI</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101c33"/><stop offset="1" stop-color="#14293c"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#7bbebc" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="card"><rect width="960" height="205" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="960" height="205" fill="url(#bg)"/>
+    <path d="M640 0H960V205H590Z" fill="url(#grid)"/>
+    <path d="M645 132H708L746 70H805L846 132H910M746 70L786 157H868" fill="none" stroke="#62dfc7" stroke-opacity=".62" stroke-width="2"/>
+    <g fill="#101c33" stroke="#83f0da" stroke-width="2">
+      <circle cx="645" cy="132" r="4"/><circle cx="708" cy="132" r="5"/><circle cx="746" cy="70" r="8"/>
+      <circle cx="805" cy="70" r="5"/><circle cx="846" cy="132" r="7"/><circle cx="910" cy="132" r="4"/>
+      <circle cx="786" cy="157" r="5"/><circle cx="868" cy="157" r="4"/>
+    </g>
+    <rect x="39" y="45" width="4" height="117" rx="2" fill="#83f0da"/>
+    <text x="60" y="66" fill="#83f0da" font-family="monospace" font-size="19" font-weight="700" letter-spacing="1.8">SOFTWARE ENGINEER</text>
+    <text x="58" y="122" fill="#f5fbff" font-family="system-ui, sans-serif" font-size="54" font-weight="750">Daniel Trindade</text>
+    <text x="61" y="157" fill="#d1dfed" font-family="system-ui, sans-serif" font-size="22">Backend · Full stack · Applied AI</text>
+  </g>
+</svg>
